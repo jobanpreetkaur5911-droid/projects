@@ -23,5 +23,6 @@ urlpatterns = [
     path('', views.home),
     path('add/',views.add_student),
     path('view/',views.view_students),
+    path('add/', views.add_student, name='add_student'),
     
 ]
